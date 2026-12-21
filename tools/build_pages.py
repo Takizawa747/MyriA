@@ -58,15 +58,27 @@ PAGE = """<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · Myric Authenticator</title>
+<meta name="theme-color" content="#0c0a16">
+<link rel="icon" href="../icon.png">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<header><a class="brand" href="../">Myric Authenticator</a></header>
-<main>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../icon.png" alt=""> Myric Authenticator</a>
+    <nav class="nav-links"><a href="../#features">Features</a><a href="../#privacy">Privacy</a><a href="../#security">Security</a><a href="../#faq">FAQ</a></nav>
+  </div>
+</header>
+<main class="doc">
 <nav class="langs">{nav}</nav>
 {sections}
 </main>
-<footer><a href="../terms/">Terms of Service</a> · <a href="../privacy/">Privacy Policy</a> · <a href="https://github.com/Takizawa747/MyriA">GitHub</a></footer>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Myric</span>
+    <nav><a href="../terms/">Terms of Service</a><a href="../privacy/">Privacy Policy</a><a href="https://github.com/Takizawa747/MyriA">GitHub</a></nav>
+  </div>
+</footer>
 </body>
 </html>
 """

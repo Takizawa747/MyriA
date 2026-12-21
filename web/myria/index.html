@@ -3,30 +3,186 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Myric Authenticator</title>
-<meta name="description" content="Free, offline 2FA authenticator for Android by Myric.">
+<title>Myric Authenticator · Free, private 2FA for Android</title>
+<meta name="description" content="Myric Authenticator is a free, offline two-factor authentication app for Android. Your codes stay on your phone, encrypted. No account, no ads, no tracking.">
+<meta name="theme-color" content="#0c0a16">
+<meta property="og:title" content="Myric Authenticator">
+<meta property="og:description" content="Free, private 2FA for Android. Your codes stay on your phone.">
+<meta property="og:image" content="https://myricbot.com/myria/icon.png">
+<meta property="og:url" content="https://myricbot.com/myria/">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="./">Myric Authenticator</a></header>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon.png" alt=""> Myric Authenticator</a>
+    <nav class="nav-links">
+      <a href="#features" data-i18n="nav_features">Features</a>
+      <a href="#privacy" data-i18n="nav_privacy">Privacy</a>
+      <a href="#security" data-i18n="nav_security">Security</a>
+      <a href="#faq" data-i18n="nav_faq">FAQ</a>
+    </nav>
+    <select class="lang" id="lang" aria-label="Language">
+      <option value="en">English</option>
+      <option value="az">Azərbaycanca</option>
+      <option value="tr">Türkçe</option>
+      <option value="ru">Русский</option>
+    </select>
+    <a class="btn btn-primary btn-small dl" href="https://github.com/Takizawa747/MyriA/releases/download/v0.7.0/MyricAuthenticator-0.7.0.apk" data-i18n="nav_download">Download</a>
+  </div>
+</header>
+
 <main>
-<div class="hero">
-<img src="icon.png" alt="Myric Authenticator icon">
-<h1>Myric Authenticator</h1>
-<p>Free, offline two-factor authentication for Android. Your codes stay on your phone, encrypted.</p>
-<p><a class="button" href="https://github.com/Takizawa747/MyriA/releases/latest">Download for Android</a></p>
-<p>Android 8.0 or newer · English · Azərbaycanca · Türkçe · Русский</p>
-</div>
-<h2>What it does</h2>
-<ul>
-<li>6 and 8 digit TOTP codes for any service that supports 2FA.</li>
-<li>Add accounts by QR code, link or key, or import them from Google Authenticator.</li>
-<li>Optional PIN and fingerprint lock, screenshot blocking.</li>
-<li>Encrypted backups with your own password.</li>
-<li>No accounts, no sync, no ads, no tracking.</li>
-</ul>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="pill"><span class="dot"></span><span data-i18n="pill">Free</span> · <span id="ver">v0.7.0</span> · Android 8+</span>
+      <h1><span data-i18n="h1_a">Your codes.</span><br><span class="grad" data-i18n="h1_b">Your phone. Nobody else.</span></h1>
+      <p class="lead" data-i18n="lead">A clean, fast two-factor authenticator that keeps every secret encrypted on your device. No account, no cloud, no ads, no tracking.</p>
+      <div class="cta">
+        <a class="btn btn-primary dl" href="https://github.com/Takizawa747/MyriA/releases/download/v0.7.0/MyricAuthenticator-0.7.0.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+          <span data-i18n="cta_download">Download for Android</span>
+        </a>
+        <a class="btn btn-ghost" href="#features" data-i18n="cta_more">See what it does</a>
+      </div>
+      <ul class="trust">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span data-i18n="t1">No account needed</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span data-i18n="t2">Works offline</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span data-i18n="t3">No ads or tracking</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5L20 7"/></svg><span data-i18n="t4">Signed releases</span></li>
+      </ul>
+    </div>
+
+    <div class="phone" aria-hidden="true">
+      <div class="screen">
+        <div class="screen-top"><span>9:41</span><span>▮▮▮ ◉</span></div>
+        <div class="screen-bar"><b>Myric Authenticator</b><span>⚙</span></div>
+        <div class="search" data-i18n="search">Search</div>
+        <div class="acc"><div class="av" style="background:#24292f">G</div><div class="acc-main"><div class="acc-name">GitHub · takizawa</div><div class="acc-code" data-code>482 913</div></div><svg class="ring" viewBox="0 0 36 36"><circle class="bg" cx="18" cy="18" r="14"/><circle class="fg" cx="18" cy="18" r="14"/></svg></div>
+        <div class="acc"><div class="av" style="background:#5865F2">D</div><div class="acc-main"><div class="acc-name">Discord · myric</div><div class="acc-code" data-code>097 351</div></div><svg class="ring" viewBox="0 0 36 36"><circle class="bg" cx="18" cy="18" r="14"/><circle class="fg" cx="18" cy="18" r="14"/></svg></div>
+        <div class="acc"><div class="av" style="background:#EA4335">G</div><div class="acc-main"><div class="acc-name">Google · you@example.com</div><div class="acc-code" data-code>615 274</div></div><svg class="ring" viewBox="0 0 36 36"><circle class="bg" cx="18" cy="18" r="14"/><circle class="fg" cx="18" cy="18" r="14"/></svg></div>
+        <div class="acc"><div class="av" style="background:#FF9900">A</div><div class="acc-main"><div class="acc-name">AWS · admin</div><div class="acc-code" data-code>330 842</div></div><svg class="ring" viewBox="0 0 36 36"><circle class="bg" cx="18" cy="18" r="14"/><circle class="fg" cx="18" cy="18" r="14"/></svg></div>
+        <div class="acc"><div class="av" style="background:#2FD0B0">C</div><div class="acc-main"><div class="acc-name">Cloudflare · myricbot.com</div><div class="acc-code" data-code>758 106</div></div><svg class="ring" viewBox="0 0 36 36"><circle class="bg" cx="18" cy="18" r="14"/><circle class="fg" cx="18" cy="18" r="14"/></svg></div>
+        <div class="fab">+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="alt">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow" data-i18n="f_eyebrow">Features</div>
+      <h2 data-i18n="f_title">Everything you need. Nothing you don't.</h2>
+      <p class="sub" data-i18n="f_sub">Built for people who want their 2FA codes fast, safe and under their own control.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3M8 9h3v3H8zM13 13h3v3h-3zM13 8h3M8 15h2"/></svg></div><h3 data-i18n="f1_t">Scan and go</h3><p data-i18n="f1_p">Add accounts by QR code, setup link or key. Move everything from Google Authenticator in one scan.</p></div>
+      <div class="card"><div class="ic mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div><h3 data-i18n="f2_t">Encrypted on your phone</h3><p data-i18n="f2_p">Secrets are sealed with AES-256 using a key from the Android Keystore. They never leave your device.</p></div>
+      <div class="card"><div class="ic amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 11c0-1.1.9-2 2-2s2 .9 2 2v2a6 6 0 0 1-1.2 3.6M8 13v-2a4 4 0 0 1 7-2.6M12 15v-4M6.2 17.6A9 9 0 0 1 5 13v-2a7 7 0 0 1 12.3-4.6M9 19.5c1-1.5 1.5-3.4 1.6-5.5"/></svg></div><h3 data-i18n="f3_t">PIN and fingerprint</h3><p data-i18n="f3_p">Lock the app with a PIN, fingerprint or face. Optional, and it locks itself after a minute in the background.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-7L9 5H6a2 2 0 0 0-2 2Z"/><path d="M12 11v5m0 0-2-2m2 2 2-2"/></svg></div><h3 data-i18n="f4_t">Encrypted backups</h3><p data-i18n="f4_p">Export all accounts into one file protected by your own password, and bring them back on any phone.</p></div>
+      <div class="card"><div class="ic mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M3 3l18 18"/></svg></div><h3 data-i18n="f5_t">Screenshot protection</h3><p data-i18n="f5_p">Codes are hidden from screenshots, screen recordings and the recent apps view. You can switch it off.</p></div>
+      <div class="card"><div class="ic amber"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z"/></svg></div><h3 data-i18n="f6_t">Your language, your theme</h3><p data-i18n="f6_p">English, Azərbaycanca, Türkçe and Русский, with light and dark mode that follow your phone.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy">
+  <div class="wrap">
+    <div class="privacy-grid">
+      <div class="card" style="padding:36px">
+        <div class="eyebrow" data-i18n="p_eyebrow">Privacy</div>
+        <div class="big-zero grad">0</div>
+        <h2 style="margin-top:8px" data-i18n="p_title">bytes of your data collected.</h2>
+        <p class="sub" style="margin:0" data-i18n="p_sub">No sign-up, no analytics, no crash reports, no cloud sync. The app works fully offline.</p>
+      </div>
+      <div class="card" style="padding:28px 32px">
+        <ul class="checklist">
+          <li><span class="x">✕</span><span data-i18n="p1">Accounts, sign-ups or email addresses</span></li>
+          <li><span class="x">✕</span><span data-i18n="p2">Ads, analytics or trackers</span></li>
+          <li><span class="x">✕</span><span data-i18n="p3">Cloud copies of your secrets</span></li>
+          <li><span class="x">✕</span><span data-i18n="p4">Saved camera images</span></li>
+          <li><span class="ok">✓</span><span data-i18n="p5">One daily version check to myricbot.com, which you can turn off</span></li>
+        </ul>
+        <p style="margin:16px 0 0"><a href="privacy/" data-i18n="p_link">Read the Privacy Policy →</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow" data-i18n="s_eyebrow">Get started</div>
+      <h2 data-i18n="s_title">Ready in under a minute</h2>
+    </div>
+    <div class="steps" style="margin-top:36px">
+      <div class="step"><h3 data-i18n="s1_t">Download</h3><p data-i18n="s1_p">Get the APK from this page and open it. Android may ask you to allow installs from your browser once.</p></div>
+      <div class="step"><h3 data-i18n="s2_t">Add an account</h3><p data-i18n="s2_p">Turn on 2FA on a website, then scan its QR code. Or import everything from Google Authenticator.</p></div>
+      <div class="step"><h3 data-i18n="s3_t">Use your codes</h3><p data-i18n="s3_p">Tap a code to copy it. A fresh code appears every 30 seconds, even with no internet.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="security">
+  <div class="wrap">
+    <div class="eyebrow" data-i18n="sec_eyebrow">Security</div>
+    <h2 data-i18n="sec_title">Check that your copy is genuine</h2>
+    <p class="sub" data-i18n="sec_sub">Every official release is signed with the same key. Install only from this page or the MyriA GitHub releases, and compare the certificate fingerprint:</p>
+    <code class="fp">5E:9E:F8:83:20:46:6E:17:CE:93:5C:37:61:4E:1A:F0:7B:A1:42:06:C9:C5:AC:86:CF:EF:C4:53:1E:89:AF:DD</code>
+    <pre class="cmd">apksigner verify --print-certs MyricAuthenticator-*.apk</pre>
+    <p style="margin-top:18px"><a href="https://github.com/Takizawa747/MyriA/blob/main/SECURITY.md" data-i18n="sec_link">How we protect your data, and how to report a problem →</a></p>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">FAQ</div>
+      <h2 data-i18n="q_title">Questions, answered</h2>
+    </div>
+    <div class="faq" style="margin-top:32px">
+      <details><summary data-i18n="q1">Is it really free?</summary><p data-i18n="a1">Yes. No subscriptions, no ads and no paid features.</p></details>
+      <details><summary data-i18n="q2">What happens if I lose my phone?</summary><p data-i18n="a2">Your secrets live only on your phone, so keep an encrypted backup and the backup codes each website gives you. With a backup you can restore every account on a new phone.</p></details>
+      <details><summary data-i18n="q3">Can I move my accounts from Google Authenticator?</summary><p data-i18n="a3">Yes. In Google Authenticator choose Transfer accounts, then Export, and scan the QR codes with Myric Authenticator.</p></details>
+      <details><summary data-i18n="q4">Why isn't it on Google Play?</summary><p data-i18n="a4">For now it is shared directly as a signed APK. The app checks for new versions itself and offers the download when one is ready.</p></details>
+      <details><summary data-i18n="q5">Which sites does it work with?</summary><p data-i18n="a5">Any site that uses standard time-based codes (TOTP): GitHub, Google, Discord, Microsoft, Cloudflare, AWS and thousands more.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="final">
+      <img src="icon.png" alt="">
+      <h2 data-i18n="final_title">Take your 2FA back</h2>
+      <p class="sub" data-i18n="final_sub">Free, private and made with care by Myric.</p>
+      <div class="cta">
+        <a class="btn btn-primary dl" href="https://github.com/Takizawa747/MyriA/releases/download/v0.7.0/MyricAuthenticator-0.7.0.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 21h16"/></svg>
+          <span data-i18n="cta_download">Download for Android</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
-<footer><a href="terms/">Terms of Service</a> · <a href="privacy/">Privacy Policy</a> · <a href="https://github.com/Takizawa747/MyriA">GitHub</a></footer>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Myric</span>
+    <nav>
+      <a href="terms/" data-i18n="ft_terms">Terms of Service</a>
+      <a href="privacy/" data-i18n="ft_privacy">Privacy Policy</a>
+      <a href="https://github.com/Takizawa747/MyriA">GitHub</a>
+      <a href="https://github.com/Takizawa747/MyriA/blob/main/SECURITY.md" data-i18n="ft_security">Security</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="site.js"></script>
 </body>
 </html>
