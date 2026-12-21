@@ -21,6 +21,7 @@ Requires Android 8.0 or newer.
 - Privacy Policy: [English](docs/privacy/en.md) · [Azərbaycanca](docs/privacy/az.md) · [Türkçe](docs/privacy/tr.md) · [Русский](docs/privacy/ru.md)
 - [Changelog](CHANGELOG.md)
 - [Security policy](SECURITY.md)
+- [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md)
 
 ## Website files
 `web/myria/` holds the static pages for https://myricbot.com/myria (home, terms, privacy) and `version.json`. Rebuild the terms and privacy pages after editing `docs/` with:

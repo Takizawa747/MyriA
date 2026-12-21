@@ -1,6 +1,6 @@
 # Myric Authenticator Kullanım Koşulları
 
-**Taslak.** Yürürlük tarihi: (sürümde yazılacak). Koşullar sürümü: 1.
+Yürürlük tarihi: 21 Aralık 2026. Koşullar sürümü: 1.
 
 Myric Authenticator'ı ("uygulama") yükleyerek veya kullanarak bu koşulları kabul etmiş olursun. Kabul etmiyorsan uygulamayı kullanma.
 
@@ -28,5 +28,8 @@ Uygulamayı değiştirip Myric adıyla dağıtma, Myric'in kimliğine bürünme 
 ## 7. Değişiklikler
 Bu koşulları güncelleyebiliriz. Değişirlerse uygulama devam etmeden önce yeni sürümü kabul etmeni isteyecektir.
 
-## 8. İletişim
+## 8. Uygulanacak hukuk
+Bu koşullar Azerbaycan Cumhuriyeti yasalarına tabidir.
+
+## 9. İletişim
 Sorular için: https://github.com/Takizawa747/MyriA/issues adresinde bir issue aç.

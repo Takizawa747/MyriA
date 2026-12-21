@@ -1,6 +1,6 @@
 # Myric Authenticator Məxfilik siyasəti
 
-**Qaralama.** Qüvvəyə minmə tarixi: (buraxılışda yazılacaq). Siyasət versiyası: 1.
+Qüvvəyə minmə tarixi: 21 dekabr 2026. Siyasət versiyası: 1.
 
 Myric Authenticator ("tətbiq") Myric tərəfindən hazırlanmış iki mərhələli doğrulama (2FA) tətbiqidir. Bu siyasət tətbiqin məlumatla nə etdiyini izah edir. Qısaca: **tətbiq sən haqqında heç nə toplamır.**
 

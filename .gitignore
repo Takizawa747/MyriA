@@ -3,3 +3,5 @@
 *.keystore
 keystore.properties
 .DS_Store
+.wrangler/
+node_modules/

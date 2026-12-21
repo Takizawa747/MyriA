@@ -1,6 +1,6 @@
 # Myric Authenticator Terms of Service
 
-**Draft.** Effective date: (set on release). Terms version: 1.
+Effective date: 21 December 2026. Terms version: 1.
 
 By installing or using Myric Authenticator ("the app") you agree to these terms. If you don't agree, don't use the app.
 
@@ -28,5 +28,8 @@ Don't modify and redistribute the app under the Myric name, impersonate Myric, o
 ## 7. Changes
 We may update these terms. If they change, the app will ask you to accept the new version before you continue.
 
-## 8. Contact
+## 8. Governing law
+These terms are governed by the laws of the Republic of Azerbaijan.
+
+## 9. Contact
 Questions: open an issue at https://github.com/Takizawa747/MyriA/issues.

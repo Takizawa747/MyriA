@@ -1,6 +1,6 @@
 # Myric Authenticator Gizlilik Politikası
 
-**Taslak.** Yürürlük tarihi: (sürümde yazılacak). Politika sürümü: 1.
+Yürürlük tarihi: 21 Aralık 2026. Politika sürümü: 1.
 
 Myric Authenticator ("uygulama"), Myric tarafından geliştirilen bir iki adımlı doğrulama (2FA) uygulamasıdır. Bu politika uygulamanın bilgilerle ne yaptığını açıklar. Kısacası: **uygulama senin hakkında hiçbir şey toplamaz.**
 

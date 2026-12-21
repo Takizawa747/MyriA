@@ -1,6 +1,6 @@
 # Myric Authenticator İstifadə şərtləri
 
-**Qaralama.** Qüvvəyə minmə tarixi: (buraxılışda yazılacaq). Şərtlərin versiyası: 1.
+Qüvvəyə minmə tarixi: 21 dekabr 2026. Şərtlərin versiyası: 1.
 
 Myric Authenticator-u ("tətbiq") quraşdırmaqla və ya istifadə etməklə bu şərtlərlə razılaşırsan. Razı deyilsənsə, tətbiqdən istifadə etmə.
 
@@ -28,5 +28,8 @@ Tətbiqi dəyişib Myric adı ilə yaymaq, Myric adından çıxış etmək, tət
 ## 7. Dəyişikliklər
 Bu şərtləri yeniləyə bilərik. Dəyişsələr, tətbiq davam etməzdən əvvəl yeni versiyanı qəbul etməyini istəyəcək.
 
-## 8. Əlaqə
+## 8. Tətbiq olunan qanun
+Bu şərtlər Azərbaycan Respublikasının qanunları ilə tənzimlənir.
+
+## 9. Əlaqə
 Suallar üçün: https://github.com/Takizawa747/MyriA/issues ünvanında issue aç.

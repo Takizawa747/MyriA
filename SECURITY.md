@@ -10,6 +10,15 @@ Include what you found, the app version (Settings → About), your Android versi
 ## Supported versions
 Only the newest release gets security fixes.
 
+## Checking that an APK is genuine
+Every official APK is signed with the same certificate. Its SHA-256 fingerprint is:
+
+```
+5E:9E:F8:83:20:46:6E:17:CE:93:5C:37:61:4E:1A:F0:7B:A1:42:06:C9:C5:AC:86:CF:EF:C4:53:1E:89:AF:DD
+```
+
+Check a downloaded APK with `apksigner verify --print-certs MyricAuthenticator-x.y.z.apk` (from the Android SDK build-tools). If the fingerprint is different, don't install it.
+
 ## How the app protects your data
 - Accounts are encrypted with AES-256-GCM using a key kept in the Android Keystore.
 - The PIN is stored only as a salted PBKDF2-HMAC-SHA256 hash, with lockout after wrong attempts.

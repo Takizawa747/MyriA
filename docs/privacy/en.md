@@ -1,6 +1,6 @@
 # Myric Authenticator Privacy Policy
 
-**Draft.** Effective date: (set on release). Policy version: 1.
+Effective date: 21 December 2026. Policy version: 1.
 
 Myric Authenticator ("the app") is a two-factor authentication (2FA) app made by Myric. This policy explains what the app does with information. In short: **the app collects nothing about you.**
 
