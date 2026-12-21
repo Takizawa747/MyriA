@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.7.0 (unreleased)
+## 0.7.0 (2026-12-21)
 - Update check: once a day (can be turned off) the app asks myricbot.com for the newest version and offers a download.
 - First signed release build.
 
