@@ -1,0 +1,7 @@
+{
+  "name": "myria-web",
+  "compatibility_date": "2026-12-21",
+  "assets": { "directory": "./web", "html_handling": "auto-trailing-slash", "not_found_handling": "none" },
+  "routes": [ { "pattern": "myricbot.com/myria*", "zone_name": "myricbot.com" } ],
+  "workers_dev": false
+}
