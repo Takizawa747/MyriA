@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.8.0 (2026-12-23)
+- Codes now open in their own window when you tap an account, and screenshots are always blocked there. The main list no longer shows codes.
+
 ## 0.7.0 (2026-12-21)
 - Update check: once a day (can be turned off) the app asks myricbot.com for the newest version and offers a download.
 - First signed release build.
