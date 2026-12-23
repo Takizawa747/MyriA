@@ -5,7 +5,8 @@ Myric Authenticator is a free, offline two-factor authentication (2FA) app for A
 - **Codes:** 6 or 8 digit TOTP codes (RFC 6238), SHA-1, SHA-256 and SHA-512.
 - **Adding accounts:** scan a QR code, paste an `otpauth://` link, type the key by hand, or import from Google Authenticator (export QR codes).
 - **Private by design:** accounts stay only on your phone, encrypted with the Android Keystore. No accounts, no sync, no ads, no analytics.
-- **Lock:** optional PIN and fingerprint/face unlock, screenshot blocking you can switch off.
+- **Lock:** optional PIN and fingerprint/face unlock.
+- **Hidden codes:** the list shows no codes. Tap an account to open its code in a separate window, where screenshots are always blocked.
 - **Backups:** encrypted export and import with your own password.
 - **Languages:** English, Azərbaycanca, Türkçe, Русский.
 
